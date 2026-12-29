@@ -1,4 +1,4 @@
-import ProfilePic from "/output.jpg";
+import ProfilePic from "/gabrielprofile.jpeg";
 import { motion } from "framer-motion";
 import { Terminal, Award, BookOpen, GraduationCap } from "lucide-react";
 
